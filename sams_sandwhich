@@ -1,1 +1,54 @@
 #sams sandwhich
+def bread_selection():
+    bread_list = ["White", "Brown", "Italian", "Granary"]
+    count=0
+    print("We have the following breads: ")
+    while count < len(bread_list):
+        print(count+1, " ", bread_list[count]) #prints out each item on the list
+        count += 1
+    bread_selected = int(input("Which bread did you want? Enter a number"))
+    return bread_list[bread_selected-1] #returns back a string
+
+def meat_selection():
+    meat_list = ["Meatballs", "Chicken", "Pork Riblet", "Turkey", "Roast beef", "Ham"]
+    count=0
+    print("We have the following meats: ")
+    while count < len(meat_list):
+        print(count+1, " ", meat_list[count]) #prints out each item on the list
+        count += 1
+    meat_selected = int(input("Which meat did you want? Enter a number"))
+    return meat_list[meat_selected-1] #returns back a string
+
+def cheese_selection():
+    cheese_list = ["Cheddar", "American", "Mozzarella", "Provolone", "Swiss"]
+    count=0
+    print("We have the following cheeses: ")
+    while count < len(cheese_list):
+        print(count+1, " ", cheese_list[count]) #prints out each item on the list
+        count += 1
+    cheese_selected = int(input("Which cheese did you want? Enter a number"))
+    return cheese_list[cheese_selected-1] #returns back a string
+
+def dressing_selection():
+    dressing_list = ["Chipotle Southwest", "Ranch", "BBQ", "Honey Mustard", "Sweet Onion"]
+    count=0
+    print("We have the following dressing: ")
+    while count < len(dressing_list):
+        print(count+1, " ", dressing_list[count]) #prints out each item on the list
+        count += 1
+    dressing_selected = int(input("Which cheese did you want? Enter a number"))
+    return dressing_list[dressing_selected-1] #returns back a string
+
+def salads_selection():
+    print("placeholder")
+
+#main program
+print("Welcome to Sam's Sandwhich shop")
+bread_choice = bread_selection() #creating a variable that calls up the bread function and returns their choice
+print(f"Your selected bread: {bread_choice}")
+meat_choice = meat_selection() #creating a variable that calls up the meat function and returns their choice
+print(f"Your selected meat: {meat_choice}")
+cheese_choice = cheese_selection() #creating a variable that calls up the cheese function and returns their choice
+print(f"Your selected cheese: {cheese_choice}")
+dressing_choice = dressing_selection() #creating a variable that calls up the cheese function and returns their choice
+print(f"Your selected cheese: {dressing_choice}")
